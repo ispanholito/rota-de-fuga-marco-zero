@@ -1,5 +1,6 @@
 node_modules/
 dist/video/
 dist/*.mp4
+release/
 .DS_Store
 Thumbs.db
